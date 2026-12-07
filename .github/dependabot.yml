@@ -3,10 +3,10 @@ updates:
   - package-ecosystem: "gomod"
     directory: "/"
     schedule:
-      # Release wave 4: Monday before the fourth Wednesday of a month.
+      # First Monday of a month.
       # The "&" requires day of month AND day of week to match.
       interval: "cron"
-      cronjob: "0 8 20-26& * 1"
+      cronjob: "0 8 1-7& * 1"
       timezone: "Europe/Berlin"
     open-pull-requests-limit: 10
     rebase-strategy: "auto"
@@ -31,10 +31,10 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      # Release wave 4: Monday before the fourth Wednesday of a month.
+      # First Monday of a month.
       # The "&" requires day of month AND day of week to match.
       interval: "cron"
-      cronjob: "30 8 20-26& * 1"
+      cronjob: "30 8 1-7& * 1"
       timezone: "Europe/Berlin"
     open-pull-requests-limit: 5
     rebase-strategy: "auto"
@@ -59,10 +59,10 @@ updates:
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
-      # Release wave 4: Monday before the fourth Wednesday of a month.
+      # First Monday of a month.
       # The "&" requires day of month AND day of week to match.
       interval: "cron"
-      cronjob: "0 9 20-26& * 1"
+      cronjob: "0 9 1-7& * 1"
       timezone: "Europe/Berlin"
     open-pull-requests-limit: 2
     rebase-strategy: "auto"
